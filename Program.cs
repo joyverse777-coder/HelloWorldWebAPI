@@ -6,6 +6,6 @@ using Microsoft.Extensions.Hosting;
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
-app.MapGet("/", () => "Hello, World!");
+app.MapGet("/", () => "Hello World! CI/CD Pipeline Test");
 
 app.Run();
